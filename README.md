@@ -34,7 +34,7 @@ College:  Symbiosis Institute of Technology, Pune  (4th Year)
 
 I like **different shades of blue** and multichromatic combinations.  
 When I'm not pushing commits, you'll find me **drawing & sketching**, going on **long cycling rides**, deep-diving into **geopolitics**, or probably checking the latest upgrades on **the Mig-29(9-12) or the ZTZ99A(P)**.  
-Randomly online when called by friends for gaming sessions — *purely by chance, ok?*
+Feel free to say hi if you see me online *:D*
 
 ---
 
